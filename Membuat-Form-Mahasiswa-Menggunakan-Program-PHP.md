@@ -1,5 +1,5 @@
 Berikut cara membuat form dan mengirim data yang di submit dengan metode post ke file php :
-> Menyalakan XAMPP
+**Menyalakan XAMPP**
 Jangan lupa untuk menyalakan `XAMPP` terlebih dahulu, lalu Klik Start pada Module Appache dan Mysql
 ![image](https://user-images.githubusercontent.com/62320821/84573318-fa719180-adc9-11ea-88da-ba4af4e86d2d.png)
 
