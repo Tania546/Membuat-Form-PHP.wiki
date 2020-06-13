@@ -24,6 +24,7 @@ Kemudian kita membuat file `php` dengan nama `biodata.php` dan masukan kode `php
 ![image](https://user-images.githubusercontent.com/62320821/84573824-0dd22c00-adcd-11ea-8d8a-936432a5a071.png)
 
 **Hasil Output**
+
 ![image](https://user-images.githubusercontent.com/62320821/84573836-217d9280-adcd-11ea-92a5-84740de91ab1.png)
 
 **Membuat Program HTML**
@@ -43,8 +44,10 @@ Maka masukkan kode seperti di bawah ini :
 Bila diperhatikan kode diatas, untuk menerima inputan dengan metode post kita menggunakan `$_POST["name"]`. 
 
 **Hasil Input**
+
 ![image](https://user-images.githubusercontent.com/62320821/84573876-5d185c80-adcd-11ea-870c-ae1c241513d2.png)
 
 **Hasil Output**
+
 ![image](https://user-images.githubusercontent.com/62320821/84573887-6b667880-adcd-11ea-85f5-28daafce2811.png)
 ***
