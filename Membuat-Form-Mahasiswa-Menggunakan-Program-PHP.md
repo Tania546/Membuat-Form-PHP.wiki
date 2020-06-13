@@ -1,9 +1,10 @@
 Berikut cara membuat form dan mengirim data yang di submit dengan metode post ke file php :
+***
 **Menyalakan XAMPP**
 Jangan lupa untuk menyalakan `XAMPP` terlebih dahulu, lalu Klik Start pada Module Appache dan Mysql
 ![image](https://user-images.githubusercontent.com/62320821/84573318-fa719180-adc9-11ea-88da-ba4af4e86d2d.png)
 
-> Membuat Program HTML 
+**Membuat Program HTML** 
 Pertama kita akan membuat file `html` dengan nama `Index.html` yang memuat NIM, Nama, Jenis Kelamin, dan Program Studi.
 Maka masukan kode `html` seperti di bawah ini :
 ![image](https://user-images.githubusercontent.com/62320821/84573326-09f0da80-adca-11ea-83ee-52873ab9200f.png)
@@ -38,3 +39,4 @@ Maka masukkan kode seperti di bawah ini :
 
 > Hasil Output
 ![image](https://user-images.githubusercontent.com/62320821/84573887-6b667880-adcd-11ea-85f5-28daafce2811.png)
+***
